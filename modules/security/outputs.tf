@@ -1,11 +1,11 @@
-output "ssh_sg" {
-  value = aws_security_group.ssh.id
+output "app_sg_id" {
+  value = aws_security_group.app.id
 }
 
-output "alb_sg" {
+output "alb_sg_id" {
   value = aws_security_group.alb.id
 }
 
-output "app_sg" {
-  value = aws_security_group.app.id
+output "ssh_sg_id" {
+  value = aws_security_group.ssh.id
 }

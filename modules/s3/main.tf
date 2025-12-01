@@ -9,11 +9,13 @@ locals {
 
 resource "aws_s3_bucket" "logging" {
   bucket = local.logging_bucket
+  force_destroy = true
   tags   = var.tags
 }
 
 resource "aws_s3_bucket" "config" {
   bucket = local.config_bucket
+  force_destroy = true
   tags   = var.tags
 }
 
